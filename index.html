@@ -182,6 +182,7 @@ h3::before { content: "▶ "; color: var(--c); }
 }
 .dates { display: flex; flex-wrap: wrap; gap: .1rem 1rem; font-size: 1.05rem; line-height: 1.1; color: var(--ink-dim); font-variant-numeric: tabular-nums; }
 .dates b { font-weight: 400; color: var(--c); }
+.links { display: flex; flex-wrap: wrap; gap: .5rem; }
 .go {
   align-self: flex-start;
   font-family: var(--head);
@@ -254,9 +255,13 @@ img { max-width: 100%; }
           <article class="card">
             <h4>FHAB Database Modernized</h4>
             <p>Python pipeline for California's freshwater harmful algal bloom data, built to the Internet of Water three-tier ingestion framework.</p>
-            <ul class="tags"><li>Python</li><li>data pipeline</li></ul>
+            <ul class="tags"><li>Python</li><li>data pipeline</li><li>staff sign-in</li></ul>
             <div class="dates"><span><b>Created</b> <time datetime="2026-06-25">Jun 25, 2026</time></span><span><b>Updated</b> <time datetime="2026-10-23">Oct 23, 2026</time></span></div>
-            <a class="go" href="https://github.com/ggearheart/FHAB_Database_Modernized">Repo ▶</a>
+            <div class="links">
+              <a class="go" href="https://fhab-web.onrender.com/">Play ▶</a>
+              <a class="go" href="https://ggearheart.github.io/FHAB_Database_Modernized/">Manual ▶</a>
+              <a class="go" href="https://github.com/ggearheart/FHAB_Database_Modernized">Repo ▶</a>
+            </div>
           </article>
           <article class="card">
             <h4>HAB Coordination Strategy</h4>
@@ -434,7 +439,7 @@ img { max-width: 100%; }
 </div>
 
 <footer>
-  <div class="wrap">Be kind, rewind. <span>▶ Play</span> opens the live site, <span>▶ Repo</span> opens the code on GitHub.</div>
+  <div class="wrap">Be kind, rewind. <span>▶ Play</span> opens the live site, <span>▶ Manual</span> opens the user guide, <span>▶ Repo</span> opens the code on GitHub.</div>
 </footer>
 </body>
 </html>
